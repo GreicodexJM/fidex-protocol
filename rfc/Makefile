@@ -9,7 +9,7 @@
 #   make clean     — remove generated output files
 #   make install   — install xml2rfc via pip3
 #
-DRAFT   = draft-greicodex-fidex-protocol-00
+DRAFT   = draft-greicodex-fidex-protocol-02
 XML     = $(DRAFT).xml
 TXT     = $(DRAFT).txt
 HTML    = $(DRAFT).html
@@ -17,10 +17,14 @@ HTML    = $(DRAFT).html
 XML2RFC = xml2rfc
 XMLLINT = xmllint
 
-.PHONY: all text html validate clean install
+.PHONY: all build txt text html validate clean install info
 
 all: validate text html
 	@echo "✅ RFC build complete: $(TXT) + $(HTML)"
+
+build: all
+
+txt: text
 
 text: $(TXT)
 

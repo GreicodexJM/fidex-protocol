@@ -8,7 +8,18 @@ This directory contains the IETF Internet-Draft for the FideX Protocol (AS5), fo
 
 | File | Title | Status |
 |------|-------|--------|
-| `draft-greicodex-fidex-protocol-00.xml` | FideX Application Statement 5 (AS5) Protocol | I-D |
+| `draft-greicodex-fidex-protocol-02.xml` | FideX Application Statement 5 (AS5) Protocol | Published I-D (current revision) |
+| `draft-greicodex-fidex-protocol-01.xml` | FideX Application Statement 5 (AS5) Protocol | Published I-D (replaced by -02) |
+
+Revision `-02` was published on December 4, 2026 and expires June 7, 2027. It
+adds the optional event capability based on CloudEvents 1.0. The submission
+record is in [REVISION-02.md](REVISION-02.md).
+
+Revision `-01` was published on September 14, 2026.
+The `-00` and `-01` sources and outputs are retained unchanged. See the
+[published draft](https://datatracker.ietf.org/doc/draft-greicodex-fidex-protocol/)
+and the revision notes ([-01](REVISION-01.md), [-02](REVISION-02.md)) for changes
+and follow-up work.
 
 ## Prerequisites
 
@@ -55,9 +66,8 @@ After running `make build`, the following files are generated:
 
 | File | Description |
 |------|-------------|
-| `draft-greicodex-fidex-protocol-00.txt` | Plain text (IETF canonical format) |
-| `draft-greicodex-fidex-protocol-00.html` | HTML with navigation |
-| `draft-greicodex-fidex-protocol-00.pdf` | PDF (requires `weasyprint` or `pdflatex`) |
+| `draft-greicodex-fidex-protocol-02.txt` | Plain text (IETF canonical format) |
+| `draft-greicodex-fidex-protocol-02.html` | HTML with navigation |
 
 ## IETF Submission
 
@@ -77,7 +87,9 @@ draft-{author/org}-{topic}-{version}.xml
 
 - `greicodex` — Individual submitter organization
 - `fidex-protocol` — The protocol name
-- `00` — First revision (increment for each new submission)
+- `00` — Initial published revision
+- `01` — Published revision dated September 14, 2026
+- `02` — Published revision dated December 4, 2026 (events based on CloudEvents)
 
 ## References
 
